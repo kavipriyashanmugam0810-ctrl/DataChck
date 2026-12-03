@@ -1,0 +1,12 @@
+.scrim{display:none}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+@media (max-width:760px){
+.side{position:fixed;left:0;top:0;z-index:40;transform:translateX(-100%);transition:transform .25s}
+.side.open{transform:none}
+.scrim.show{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:30;display:block}
+.menu{display:inline-block}
+.top{padding:.8rem 1rem;flex-wrap:wrap}.top h1{font-size:1.2rem}
+main{padding:1rem}
+.bar{grid-template-columns:100px 1fr 44px}
+}
+@media (max-width:480px){.top-actions .btn:first-child{display:none}}

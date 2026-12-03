@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DataCheck – AI-Powered Data Validation</title>
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/dashboard.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="side" id="side">
+    <div class="brand"><img src="assets/icons/favicon.svg" alt="" width="28" height="28"><span>DataCheck</span></div>
+    <nav id="nav" aria-label="Main">
+      <button data-view="dashboard">Dashboard</button>
+      <button data-view="upload">Upload</button>
+      <button data-view="preview">Data preview</button>
+      <button data-view="validate">Validate</button>
+      <button data-view="results">Results</button>
+      <button data-view="reports">Reports</button>
+    </nav>
+    <p class="side-note">Files are checked in your browser and never leave your device.</p>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <div class="main">
+    <header class="top">
+      <button class="btn ghost menu" id="menuBtn" aria-label="Open menu">Menu</button>
+      <h1 id="viewTitle">Dashboard</h1>
+      <div class="top-actions">
+        <button class="btn" id="newBtn">New validation</button>
+        <button class="btn ghost" id="themeBtn" aria-label="Switch theme">Dark theme</button>
+      </div>
+    </header>
+    <main>
+      <section class="view" id="v-dashboard"></section>
+      <section class="view" id="v-upload"></section>
+      <section class="view" id="v-preview"></section>
+      <section class="view" id="v-validate"></section>
+      <section class="view" id="v-results"></section>
+      <section class="view" id="v-reports"></section>
+    </main>
+  </div>
+</div>
+<div class="loader" id="loader" hidden><div class="spin"></div><span id="loaderText">Working…</span></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/validation.js"></script>
+<script src="js/upload.js"></script>
+<script src="js/reports.js"></script>
+<script src="js/dashboard.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
